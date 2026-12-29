@@ -169,9 +169,51 @@ The Bug-Catching Contest encounter data is kept in a separate table for a few co
 
 In Generation 1, almost every single game had a different set of in-game trades. In Generation 2, they are instead mostly the same, which is why there is no **game** column here like there is in Generation 1.
 
-## Evolution data
+## Species data
 
-This is all present exclusively in evolution.csv, which can be applied to both Generations.
+Species data is generally the same across every single Generation 1 and Generation 2 game, with rare exception. `species_gen1.csv` exists to keep separate some information related to inter-generation transfer. The last bit of exceptional information is present in the README, and pertains to Pokémon Yellow.
+
+### species.csv
+
+- **name** (string): Species name.
+- **olddex** (integer): "Old Pokédex" number. This is also the Generation 1 Pokédex number for Generation 1 species.
+- **newdex** (integer): "New Pokédex" number.
+- **gen1index** (integer): Internal index number in Generation 1. Generation 2 Pokémon also have these, and it's used for conversion by the Time Capsule.
+- **type1** (string): Species' first type.
+- **type2** (string): Species' second type. Is *null* if the species does not have a second type.
+- **hp** (integer): Species' base HP.
+- **atk** (integer): Species' base Attack.
+- **def** (integer): Species' base Defense.
+- **spatk** (integer): Species' base Special Attack.
+- **spdef** (integer): Species' base Special Defense.
+- **spd** (integer): Species' base Speed.
+- **exp** (integer): Species' base Experience yield.
+- **catchrate** (integer): Species' base catch rate.
+- **growth** (integer): Species' Experience growth curve. Possible values:
+  - 0: Slow
+  - 1: Medium Slow
+  - 2: Medium Fast
+  - 3: Fast
+- **item1** (string): Species' more common held item when encountered in an unstaged wild battle in Generation 2. There is always a `¼ × 235/256`, or ~23% chance of a wild encounter holding this item.
+- **item2** (string): Species' less common held item when encountered in an unstaged wild battle in Generation 2. There is always a `¼ × 21/256`, or ~2% chance of a wild encounter holding this item.
+- **gender** (integer): Species' gender ratio, represented solely as the rate out of 1,000 for being female. Is *null* if the species has no gender.
+- **egg1** (string): Species' first Egg group.
+- **egg2** (string): Species' second Egg group. Is *null* if the species is not in a second Egg group.
+- **hatch** (integer): Number of step cycles needed to hatch an Egg of this species.
+
+Species' height and weight may be added in the future. When that happens, the units will be metric (meters for height, kilograms for weight).
+
+### species_gen1.csv
+
+This table contains exclusively Generation 1 Pokémon.
+
+- **name** (string): Species' name.
+- **special** (integer): Species' base Special from Generation 1.
+- **held_item** (string): All Pokémon from Generation 1 hold an item when transferred into Generation 2 for the first time. *Neither this table nor `species.csv` account for the held-item and catch rate differences for three specific Pokémon in Pokémon Yellow*. Check the README for these exceptions.
+
+### evolution.csv
+
+Can be used for both Generations. Simply exclude evolutions not present in Generation 1.
 
 - **from** (string): The Pokémon that is evolving (i.e. *before* the evolution).
 - **to** (string): The Pokémon that will be evolved into (i.e. *after* the evolution).

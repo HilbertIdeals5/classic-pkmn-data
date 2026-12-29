@@ -12,10 +12,18 @@ I recommend importing it into a proper database, like a SQL database, to make be
 
 There is no license. The data itself is not mine, so please use it, rework it, and reshare it freely.
 
-**NOTE:** All encounter data is oriented around the **international releases first**. There are two corrections you need to make manually if you want to use this data for the original Japanese releases:
+### Special exceptions (IMPORTANT)
+
+All encounter data is oriented around the *international releases first*. There are two corrections you need to make manually if you want to use this data for the original Japanese releases:
 
 - **Red & Green in-game trade:** give-Nidoran♂-get-Nidoran♀ in international, is give-Nidoran♀-get-Nidoran♂ in Japan. In other words, the Nidorans' genders are swapped.
 - **Gold & Silver wild encounters:** for Gold, swap all Teddiursa and Ursaring for Phanpy and Donphan; for Silver, swap all Phanpy and Donphan for Teddiursa and Ursaring.
+
+Also, three Pokémon species' held-item and catch rate stats are altered *specifically* in Pokémon Yellow. They are:
+
+- **Kadabra**, whose catch rate stays the same, but whose held item is the *TwistedSpoon*.
+- **Dragonair**, whose catch rate is changed to *27*, and whose held item is changed to the *Protein*.
+- **Dragonite**, whose catch rate is changed to *9*, and whose held item is changed to the *Antidote*.
 
 ## Why did you make it?
 
