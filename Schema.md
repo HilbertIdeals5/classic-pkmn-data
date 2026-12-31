@@ -171,7 +171,7 @@ In Generation 1, almost every single game had a different set of in-game trades.
 
 ## Species data
 
-Species data is generally the same across every single Generation 1 and Generation 2 game, with rare exception. `species_gen1.csv` exists to keep separate some information related to inter-generation transfer. The last bit of exceptional information is present in the README, and pertains to Pokémon Yellow.
+Species data is generally the same across every single Generation 1 and Generation 2 game, with rare exception. `species_gen1.csv` exists to keep separate some information related to inter-generation transfer. The last bit of exceptional information is present in the [README](./README.md#exceptional-situations-important), and pertains to Pokémon Yellow.
 
 ### species.csv
 
@@ -219,7 +219,7 @@ This table contains exclusively Generation 1 Pokémon.
 
 - **name** (string): Species' name.
 - **special** (integer): Species' base Special from Generation 1.
-- **held_item** (string): All Pokémon from Generation 1 hold an item when transferred into Generation 2 for the first time. *Neither this table nor `species.csv` account for the held-item and catch rate differences for three specific Pokémon in Pokémon Yellow*. Check the README for these exceptions.
+- **held_item** (string): All Pokémon from Generation 1 hold an item when transferred into Generation 2 for the first time. *Neither this table nor `species.csv` account for the held-item and catch rate differences for three specific Pokémon in Pokémon Yellow*. Check the [README](./README.md#exceptional-situations-important) for these exceptions.
 
 ### evolution.csv
 
