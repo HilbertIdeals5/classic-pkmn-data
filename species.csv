@@ -1,0 +1,252 @@
+name,olddex,newdex,gen1index,height,weight,type1,type2,hp,atk,def,spatk,spdef,spd,exp,catchrate,growth,item1,item2,gender,egg1,egg2,hatch
+Bulbasaur,1,226,153,7,69,Grass,Poison,45,49,49,65,65,45,64,45,1,,,125,Monster,Plant,20
+Ivysaur,2,227,9,10,130,Grass,Poison,60,62,63,80,80,60,141,45,1,,,125,Monster,Plant,20
+Venusaur,3,228,154,20,1000,Grass,Poison,80,82,83,100,100,80,208,45,1,,,125,Monster,Plant,20
+Charmander,4,229,176,6,85,Fire,,39,52,43,60,50,65,65,45,1,,,125,Monster,Dragon,20
+Charmeleon,5,230,178,11,190,Fire,,58,64,58,80,65,80,142,45,1,,,125,Monster,Dragon,20
+Charizard,6,231,180,17,905,Fire,Flying,78,84,78,109,85,100,209,45,1,,,125,Monster,Dragon,20
+Squirtle,7,232,177,5,90,Water,,44,48,65,50,64,43,66,45,1,,,125,Monster,"Water 1",20
+Wartortle,8,233,179,10,225,Water,,59,63,80,65,80,58,143,45,1,,,125,Monster,"Water 1",20
+Blastoise,9,234,28,16,855,Water,,79,83,100,85,105,78,210,45,1,,,125,Monster,"Water 1",20
+Caterpie,10,24,123,3,29,Bug,,45,30,35,20,20,45,53,255,2,,,500,Bug,,15
+Metapod,11,25,124,7,99,Bug,,50,20,55,25,25,30,72,120,2,,,500,Bug,,15
+Butterfree,12,26,125,11,320,Bug,Flying,60,45,50,80,80,70,160,45,2,SilverPowder,,500,Bug,,15
+Weedle,13,27,112,3,32,Bug,Poison,40,35,30,20,20,50,52,255,2,,,500,Bug,,15
+Kakuna,14,28,113,6,100,Bug,Poison,45,25,50,25,25,35,71,120,2,,,500,Bug,,15
+Beedrill,15,29,114,10,295,Bug,Poison,65,80,40,45,80,75,159,45,2,"Poison Barb",,500,Bug,,15
+Pidgey,16,10,36,3,18,Normal,Flying,40,45,40,35,35,56,55,255,1,,,500,Flying,,15
+Pidgeotto,17,11,150,11,300,Normal,Flying,63,60,55,50,50,71,113,120,1,,,500,Flying,,15
+Pidgeot,18,12,151,15,395,Normal,Flying,83,80,75,70,70,91,172,45,1,,,500,Flying,,15
+Rattata,19,17,165,3,35,Normal,,30,56,35,25,35,72,57,255,2,,,500,Ground,,15
+Raticate,20,18,166,7,185,Normal,,55,81,60,50,70,97,116,90,2,,,500,Ground,,15
+Spearow,21,13,5,3,20,Normal,Flying,40,60,30,31,31,70,58,255,2,,,500,Flying,,15
+Fearow,22,14,35,12,380,Normal,Flying,65,90,65,61,61,100,162,90,2,"Sharp Beak",,500,Flying,,15
+Ekans,23,50,108,20,69,Poison,,35,60,44,40,54,55,62,255,2,,,500,Ground,Dragon,20
+Arbok,24,51,45,35,650,Poison,,60,85,69,65,79,80,147,90,2,,,500,Ground,Dragon,20
+Pikachu,25,22,84,4,60,Electric,,35,55,30,50,40,90,82,190,2,Berry,,500,Ground,Fairy,10
+Raichu,26,23,85,8,300,Electric,,60,90,55,90,80,100,122,75,2,Berry,,500,Ground,Fairy,10
+Sandshrew,27,48,96,6,120,Ground,,50,75,85,20,30,40,93,255,2,,,500,Ground,,20
+Sandslash,28,49,97,10,295,Ground,,75,100,110,45,55,65,163,90,2,,,500,Ground,,20
+"Nidoran♀",29,95,15,4,70,Poison,,55,47,52,40,40,41,59,235,1,,,1000,Monster,Ground,20
+Nidorina,30,96,168,8,200,Poison,,70,62,67,55,55,56,117,120,1,,,1000,"No Eggs",,20
+Nidoqueen,31,97,16,13,600,Poison,Ground,90,82,87,75,85,76,194,45,1,,,1000,"No Eggs",,20
+"Nidoran♂",32,98,3,5,90,Poison,,46,57,40,40,40,50,60,235,1,,,0,Monster,Ground,20
+Nidorino,33,99,167,9,195,Poison,,61,72,57,55,55,65,118,120,1,,,0,Monster,Ground,20
+Nidoking,34,100,7,14,620,Poison,Ground,81,92,77,85,75,85,195,45,1,,,0,Monster,Ground,20
+Clefairy,35,41,4,6,75,Normal,,70,45,48,60,65,35,68,150,3,"Moon Stone",MysteryBerry,750,Fairy,,10
+Clefable,36,42,142,13,400,Normal,,95,70,73,85,90,60,129,25,3,"Moon Stone",MysteryBerry,750,Fairy,,10
+Vulpix,37,125,82,6,99,Fire,,38,41,40,50,65,65,63,190,2,"Burnt Berry","Burnt Berry",750,Ground,,20
+Ninetales,38,126,83,11,199,Fire,,73,76,75,81,100,100,178,75,2,"Burnt Berry","Burnt Berry",750,Ground,,20
+Jigglypuff,39,44,100,5,55,Normal,,115,45,20,45,25,20,76,170,3,,,750,Fairy,,10
+Wigglytuff,40,45,101,10,120,Normal,,140,70,45,75,50,45,109,50,3,,,750,Fairy,,10
+Zubat,41,37,107,8,75,Poison,Flying,40,45,35,30,40,55,54,255,2,,,500,Flying,,15
+Golbat,42,38,130,16,550,Poison,Flying,75,80,70,65,75,90,171,90,2,,,500,Flying,,15
+Oddish,43,83,185,5,54,Grass,Poison,45,50,55,75,65,30,78,255,1,,,500,Plant,,20
+Gloom,44,84,186,8,86,Grass,Poison,60,65,70,85,75,40,132,120,1,,,500,Plant,,20
+Vileplume,45,85,187,12,186,Grass,Poison,75,80,85,100,90,50,184,45,1,,,500,Plant,,20
+Paras,46,70,109,3,54,Bug,Grass,35,70,55,45,55,25,70,190,2,"Big Mushroom",TinyMushroom,500,Bug,Plant,20
+Parasect,47,71,46,10,295,Bug,Grass,60,95,80,60,80,30,128,75,2,"Big Mushroom",TinyMushroom,500,Bug,Plant,20
+Venonat,48,108,65,10,300,Bug,Poison,60,55,50,40,55,45,75,190,2,,,500,Bug,,20
+Venomoth,49,109,119,15,125,Bug,Poison,70,65,60,90,75,90,138,75,2,,,500,Bug,,20
+Diglett,50,132,59,2,8,Ground,,10,55,25,35,45,95,81,255,2,,,500,Ground,,20
+Dugtrio,51,133,118,7,333,Ground,,35,80,50,50,70,120,153,50,2,,,500,Ground,,20
+Meowth,52,136,77,4,42,Normal,,40,45,35,40,40,90,69,255,2,,,500,Ground,,20
+Persian,53,137,144,10,320,Normal,,65,70,60,65,65,115,148,90,2,,,500,Ground,,20
+Psyduck,54,138,47,8,196,Water,,50,52,48,65,50,55,80,190,2,,,500,"Water 1",Ground,20
+Golduck,55,139,128,17,766,Water,,80,82,78,95,80,85,174,75,2,,,500,"Water 1",Ground,20
+Mankey,56,134,57,5,280,Fighting,,40,80,35,35,45,70,74,190,2,,,500,Ground,,20
+Primeape,57,135,117,10,320,Fighting,,65,105,60,60,70,95,149,75,2,,,500,Ground,,20
+Growlithe,58,127,33,7,190,Fire,,55,70,45,70,50,60,91,190,0,"Burnt Berry","Burnt Berry",250,Ground,,20
+Arcanine,59,128,20,19,1550,Fire,,90,110,80,100,80,95,213,75,0,"Burnt Berry","Burnt Berry",250,Ground,,20
+Poliwag,60,72,71,6,124,Water,,40,50,40,40,40,90,77,255,1,,,500,"Water 1",,20
+Poliwhirl,61,73,110,10,200,Water,,65,65,65,50,50,90,131,120,1,"King's Rock",,500,"Water 1",,20
+Poliwrath,62,74,111,13,540,Water,Fighting,90,85,95,70,90,70,185,45,1,"King's Rock",,500,"Water 1",,20
+Abra,63,89,148,9,195,Psychic,,25,20,15,105,55,90,73,200,1,,,250,Humanshape,,20
+Kadabra,64,90,38,13,565,Psychic,,40,35,30,120,70,105,145,100,1,,,250,Humanshape,,20
+Alakazam,65,91,149,15,480,Psychic,,55,50,45,135,85,120,186,50,1,,,250,Humanshape,,20
+Machop,66,140,106,8,195,Fighting,,70,80,50,35,35,35,88,180,1,,,250,Humanshape,,20
+Machoke,67,141,41,15,705,Fighting,,80,100,70,50,60,45,146,90,1,,,250,Humanshape,,20
+Machamp,68,142,126,16,1300,Fighting,,90,130,80,65,85,55,193,45,1,,,250,Humanshape,,20
+Bellsprout,69,64,188,7,40,Grass,Poison,50,75,35,70,30,40,84,255,1,,,500,Plant,,20
+Weepinbell,70,65,189,10,64,Grass,Poison,65,90,50,85,45,55,151,120,1,,,500,Plant,,20
+Victreebel,71,66,190,17,155,Grass,Poison,80,105,65,100,60,70,191,45,1,,,500,Plant,,20
+Tentacool,72,162,24,9,455,Water,Poison,40,40,35,50,100,70,105,190,0,,,500,"Water 3",,20
+Tentacruel,73,163,155,16,550,Water,Poison,80,70,65,80,120,100,205,60,0,,,500,"Water 3",,20
+Geodude,74,34,169,4,200,Rock,Ground,40,80,100,30,30,20,86,255,1,Everstone,,500,Mineral,,15
+Graveler,75,35,39,10,1050,Rock,Ground,55,95,115,45,45,35,134,120,1,Everstone,,500,Mineral,,15
+Golem,76,36,49,14,3000,Rock,Ground,80,110,130,55,65,45,177,45,1,Everstone,,500,Mineral,,15
+Ponyta,77,201,163,10,300,Fire,,50,85,55,65,65,90,152,190,2,,,500,Ground,,20
+Rapidash,78,202,164,17,950,Fire,,65,100,70,80,80,105,192,60,2,,,500,Ground,,20
+Slowpoke,79,80,37,12,360,Water,Psychic,90,65,65,40,40,15,99,190,2,"King's Rock",,500,Monster,"Water 1",20
+Slowbro,80,81,8,16,785,Water,Psychic,95,75,110,100,80,30,164,75,2,"King's Rock",,500,Monster,"Water 1",20
+Magnemite,81,118,173,3,60,Electric,Steel,25,35,70,95,55,45,89,190,2,"Metal Coat",,,Mineral,,20
+Magneton,82,119,54,10,600,Electric,Steel,50,60,95,120,70,70,161,60,2,"Metal Coat",,,Mineral,,20
+"Farfetch'd",83,158,64,8,150,Normal,Flying,52,65,55,58,62,60,94,45,2,Stick,,500,Flying,Ground,20
+Doduo,84,199,70,14,392,Normal,Flying,35,85,45,35,35,75,96,190,2,,,500,Flying,,20
+Dodrio,85,200,116,18,852,Normal,Flying,60,110,70,60,60,100,158,45,2,"Sharp Beak",,500,Flying,,20
+Seel,86,176,58,11,900,Water,,65,45,55,45,70,45,100,190,2,,,500,"Water 1",Ground,20
+Dewgong,87,177,120,17,1200,Water,Ice,90,70,80,70,95,70,176,75,2,,,500,"Water 1",Ground,20
+Grimer,88,116,13,9,300,Poison,,80,80,50,40,50,25,90,190,2,Nugget,,500,Indeterminate,,20
+Muk,89,117,136,12,300,Poison,,105,105,75,65,100,50,157,75,2,Nugget,,500,Indeterminate,,20
+Shellder,90,169,23,3,40,Water,,30,65,100,45,25,40,97,190,0,"Big Pearl",Pearl,500,"Water 3",,20
+Cloyster,91,170,139,15,1325,Water,Ice,50,95,180,85,45,70,203,60,0,"Big Pearl",Pearl,500,"Water 3",,20
+Gastly,92,58,25,13,1,Ghost,Poison,30,35,30,100,35,80,95,190,1,,,500,Indeterminate,,20
+Haunter,93,59,147,16,1,Ghost,Poison,45,50,45,115,55,95,126,90,1,,,500,Indeterminate,,20
+Gengar,94,60,14,15,405,Ghost,Poison,60,65,60,130,75,110,190,45,1,,,500,Indeterminate,,20
+Onix,95,62,34,88,2100,Rock,Ground,35,45,160,30,45,70,108,45,2,,,500,Mineral,,25
+Drowzee,96,87,48,10,324,Psychic,,60,48,45,43,90,42,102,190,2,,,500,Humanshape,,20
+Hypno,97,88,129,16,756,Psychic,,85,73,70,73,115,67,165,75,2,,,500,Humanshape,,20
+Krabby,98,164,78,4,65,Water,,30,105,90,25,25,50,115,225,2,,,500,"Water 3",,20
+Kingler,99,165,138,13,600,Water,,55,130,115,50,50,75,206,60,2,,,500,"Water 3",,20
+Voltorb,100,120,6,5,104,Electric,,40,30,50,55,55,100,103,190,2,,,,Mineral,,20
+Electrode,101,121,141,12,666,Electric,,60,50,70,80,80,140,150,60,2,,,,Mineral,,20
+Exeggcute,102,104,12,4,25,Grass,Psychic,60,40,80,60,45,40,98,90,0,,,500,Plant,,20
+Exeggutor,103,105,10,20,1200,Grass,Psychic,95,95,85,125,65,55,212,45,0,,,500,Plant,,20
+Cubone,104,203,17,4,65,Ground,,50,50,95,40,50,35,87,190,2,"Thick Club",,500,Monster,,20
+Marowak,105,204,145,10,450,Ground,,60,80,110,50,80,45,124,75,2,"Thick Club",,500,Monster,,20
+Hitmonlee,106,144,43,15,498,Fighting,,50,120,53,35,110,87,139,45,2,,,0,Humanshape,,25
+Hitmonchan,107,145,44,14,502,Fighting,,50,105,79,35,110,76,140,45,2,,,0,Humanshape,,25
+Lickitung,108,178,11,12,655,Normal,,90,55,75,60,75,30,127,45,2,,,500,Monster,,20
+Koffing,109,114,55,6,10,Poison,,40,65,95,60,45,35,114,190,2,,,500,Indeterminate,,20
+Weezing,110,115,143,12,95,Poison,,65,90,120,85,70,60,173,60,2,,,500,Indeterminate,,20
+Rhyhorn,111,206,18,10,1150,Ground,Rock,80,85,95,30,30,25,135,120,0,,,500,Monster,Ground,20
+Rhydon,112,207,1,19,1200,Ground,Rock,105,130,120,45,45,40,204,60,0,,,500,Monster,Ground,20
+Chansey,113,217,40,11,346,Normal,,250,5,5,35,105,50,255,30,3,"Lucky Egg",,1000,Fairy,,40
+Tangela,114,179,30,10,350,Grass,,65,55,115,100,40,60,166,45,2,,,500,Plant,,20
+Kangaskhan,115,205,2,22,800,Normal,,105,95,80,40,80,90,175,45,2,,,1000,Monster,,20
+Horsea,116,186,92,4,80,Water,,30,40,70,70,25,60,83,225,2,"Dragon Scale",,500,"Water 1",Dragon,20
+Seadra,117,187,93,12,250,Water,,55,65,95,95,45,85,155,75,2,"Dragon Scale",,500,"Water 1",Dragon,20
+Goldeen,118,78,157,6,150,Water,,45,67,60,35,50,63,111,225,2,,,500,"Water 2",,20
+Seaking,119,79,158,13,390,Water,,80,92,65,65,80,68,170,60,2,,,500,"Water 2",,20
+Staryu,120,167,27,8,345,Water,,30,45,55,70,55,85,106,225,0,"Star Piece",Stardust,,"Water 3",,20
+Starmie,121,168,152,11,800,Water,Psychic,60,75,85,100,85,115,207,60,0,"Star Piece",Stardust,,"Water 3",,20
+"Mr. Mime",122,156,42,13,545,Psychic,,40,45,65,100,120,90,136,45,2,MysteryBerry,,500,Humanshape,,25
+Scyther,123,110,26,15,560,Bug,Flying,70,110,80,55,80,105,187,45,2,,,500,Bug,,25
+Jynx,124,153,72,14,406,Ice,Psychic,65,50,35,115,95,95,137,45,2,"Ice Berry","Ice Berry",1000,Humanshape,,25
+Electabuzz,125,155,53,11,300,Electric,,65,83,57,95,85,105,156,45,2,,,250,Humanshape,,25
+Magmar,126,151,51,13,445,Fire,,65,95,57,100,85,93,167,45,2,"Burnt Berry","Burnt Berry",250,Humanshape,,25
+Pinsir,127,112,29,15,550,Bug,,65,125,100,55,70,85,200,45,0,,,500,Bug,,25
+Tauros,128,148,60,14,884,Normal,,75,100,95,40,70,110,211,45,0,,,0,Ground,,20
+Magikarp,129,76,133,9,100,Water,,20,10,55,15,20,80,20,255,0,,,500,"Water 2",Dragon,5
+Gyarados,130,77,22,65,2350,Water,Flying,95,125,79,60,100,81,214,45,0,,,500,"Water 2",Dragon,5
+Lapras,131,219,19,25,2200,Water,Ice,130,85,80,85,95,60,219,45,0,,,500,Monster,"Water 1",40
+Ditto,132,92,76,3,40,Normal,,48,48,48,48,48,48,61,35,2,,,,Ditto,,20
+Eevee,133,180,102,3,65,Normal,,55,55,50,45,65,55,92,45,2,,,125,Ground,,35
+Vaporeon,134,181,105,10,290,Water,,130,65,60,110,95,65,196,45,2,,,125,Ground,,35
+Jolteon,135,182,104,8,245,Electric,,65,65,60,110,95,130,197,45,2,,,125,Ground,,35
+Flareon,136,183,103,9,250,Fire,,65,130,60,95,110,65,198,45,2,,,125,Ground,,35
+Porygon,137,215,170,8,365,Normal,,65,60,70,85,75,40,130,45,2,,,,Mineral,,20
+Omanyte,138,220,98,4,75,Rock,Water,35,40,100,90,55,35,120,45,2,,,125,"Water 1","Water 3",30
+Omastar,139,221,99,10,350,Rock,Water,70,60,125,115,70,55,199,45,2,,,125,"Water 1","Water 3",30
+Kabuto,140,222,90,5,115,Rock,Water,30,80,90,55,45,55,119,45,2,,,125,"Water 1","Water 3",30
+Kabutops,141,223,91,13,405,Rock,Water,60,115,105,65,70,80,201,45,2,,,125,"Water 1","Water 3",30
+Aerodactyl,142,224,171,18,590,Rock,Flying,80,105,65,60,75,130,202,45,0,,,125,Flying,,35
+Snorlax,143,225,132,21,4600,Normal,,160,110,65,65,110,30,154,25,0,Leftovers,Leftovers,125,Monster,,40
+Articuno,144,235,74,17,554,Ice,Flying,90,85,100,95,125,85,215,3,0,,,,"No Eggs",,80
+Zapdos,145,236,75,16,526,Electric,Flying,90,90,85,125,90,100,216,3,0,,,,"No Eggs",,80
+Moltres,146,237,73,20,600,Fire,Flying,90,100,90,125,85,90,217,3,0,,,,"No Eggs",,80
+Dratini,147,241,88,18,33,Dragon,,41,64,45,50,50,50,67,45,0,"Dragon Scale",,500,"Water 1",Dragon,40
+Dragonair,148,242,89,40,165,Dragon,,61,84,65,70,70,70,144,45,0,"Dragon Scale",,500,"Water 1",Dragon,40
+Dragonite,149,243,66,22,2100,Dragon,Flying,91,134,95,100,100,80,218,45,0,"Dragon Scale",,500,"Water 1",Dragon,40
+Mewtwo,150,249,131,20,1220,Psychic,,106,110,90,154,90,130,220,3,0,"Berserk Gene",,,"No Eggs",,120
+Mew,151,250,21,4,40,Psychic,,100,100,100,100,100,100,64,45,1,MiracleBerry,,,"No Eggs",,120
+Chikorita,152,1,191,9,64,Grass,,45,49,65,49,65,45,64,45,1,,,125,Monster,Plant,20
+Bayleef,153,2,192,12,158,Grass,,60,62,80,63,80,60,141,45,1,,,125,Monster,Plant,20
+Meganium,154,3,193,18,1005,Grass,,80,82,100,83,100,80,208,45,1,,,125,Monster,Plant,20
+Cyndaquil,155,4,194,5,79,Fire,,39,52,43,60,50,65,65,45,1,,,125,Ground,,20
+Quilava,156,5,195,9,190,Fire,,58,64,58,80,65,80,142,45,1,,,125,Ground,,20
+Typhlosion,157,6,196,17,795,Fire,,78,84,78,109,85,100,209,45,1,,,125,Ground,,20
+Totodile,158,7,197,6,95,Water,,50,65,64,44,48,43,66,45,1,,,125,Monster,"Water 1",20
+Croconaw,159,8,198,11,250,Water,,65,80,80,59,63,58,143,45,1,,,125,Monster,"Water 1",20
+Feraligatr,160,9,199,23,888,Water,,85,105,100,79,83,78,210,45,1,,,125,Monster,"Water 1",20
+Sentret,161,19,200,8,60,Normal,,35,46,34,35,45,20,57,255,2,Berry,,500,Ground,,15
+Furret,162,20,201,18,325,Normal,,85,76,64,45,55,90,116,90,2,"Gold Berry",Berry,500,Ground,,15
+Hoothoot,163,15,202,7,212,Normal,Flying,60,30,30,36,56,50,58,255,2,,,500,Flying,,15
+Noctowl,164,16,203,16,408,Normal,Flying,100,50,50,76,96,70,162,90,2,,,500,Flying,,15
+Ledyba,165,30,204,10,108,Bug,Flying,40,20,30,40,80,55,54,255,3,,,500,Bug,,15
+Ledian,166,31,205,14,356,Bug,Flying,55,35,50,55,110,85,134,90,3,,,500,Bug,,15
+Spinarak,167,32,206,5,85,Bug,Poison,40,60,40,40,40,30,54,255,3,,,500,Bug,,15
+Ariados,168,33,207,11,335,Bug,Poison,70,90,70,60,60,40,134,90,3,,,500,Bug,,15
+Crobat,169,39,208,18,750,Poison,Flying,85,90,80,70,80,130,204,90,2,,,500,Flying,,15
+Chinchou,170,174,209,5,120,Water,Electric,75,38,38,56,56,67,90,190,0,,,500,"Water 2",,20
+Lanturn,171,175,210,12,225,Water,Electric,125,58,58,76,76,67,156,75,0,,,500,"Water 2",,20
+Pichu,172,21,211,3,20,Electric,,20,40,15,35,35,60,42,190,2,Berry,,500,"No Eggs",,10
+Cleffa,173,40,212,3,30,Normal,,50,25,28,45,55,15,37,150,3,"Moon Stone",MysteryBerry,750,"No Eggs",,10
+Igglybuff,174,43,213,3,10,Normal,,90,30,15,40,20,15,39,170,3,,,750,"No Eggs",,10
+Togepi,175,46,214,3,15,Normal,,35,20,65,40,65,20,74,190,3,,,125,"No Eggs",,10
+Togetic,176,47,215,6,32,Normal,Flying,55,40,85,80,105,40,114,75,3,,,125,Flying,Fairy,10
+Natu,177,159,216,2,20,Psychic,Flying,40,50,45,70,45,70,73,190,2,,,500,Flying,,20
+Xatu,178,160,217,15,150,Psychic,Flying,65,75,70,95,70,95,171,75,2,,,500,Flying,,20
+Mareep,179,53,218,6,78,Electric,,55,40,40,65,45,35,59,235,1,,,500,Monster,Ground,20
+Flaaffy,180,54,219,8,133,Electric,,70,55,55,80,60,45,117,120,1,,,500,Monster,Ground,20
+Ampharos,181,55,220,14,615,Electric,,90,75,75,115,90,55,194,45,1,,,500,Monster,Ground,20
+Bellossom,182,86,221,4,58,Grass,,75,80,85,90,100,50,184,45,1,,,500,Plant,,20
+Marill,183,130,222,4,85,Water,,70,20,50,20,50,40,58,190,3,,,500,"Water 1",Fairy,20
+Azumarill,184,131,223,8,285,Water,,100,50,80,50,80,50,153,75,3,,,500,"Water 1",Fairy,20
+Sudowoodo,185,106,224,12,380,Rock,,70,100,115,30,65,30,135,65,2,,,500,Mineral,,20
+Politoed,186,75,225,11,339,Water,,90,75,75,90,100,70,185,45,1,"King's Rock",,500,"Water 1",,20
+Hoppip,187,67,226,4,5,Grass,Flying,35,35,40,35,55,50,74,255,1,,,500,Fairy,Plant,20
+Skiploom,188,68,227,6,10,Grass,Flying,55,45,50,45,65,80,136,120,1,,,500,Fairy,Plant,20
+Jumpluff,189,69,228,8,30,Grass,Flying,75,55,70,55,85,110,176,45,1,,,500,Fairy,Plant,20
+Aipom,190,122,229,8,115,Normal,,55,70,55,40,55,85,94,45,3,,,500,Ground,,20
+Sunkern,191,102,230,3,18,Grass,,30,30,30,30,30,30,52,235,1,,,500,Plant,,20
+Sunflora,192,103,231,8,85,Grass,,75,75,55,105,85,30,146,120,1,,,500,Plant,,20
+Yanma,193,101,232,12,380,Bug,Flying,65,65,45,75,45,95,147,75,2,,,500,Bug,,20
+Wooper,194,56,233,4,85,Water,Ground,55,45,45,25,25,15,52,255,2,,,500,"Water 1",Ground,20
+Quagsire,195,57,234,14,750,Water,Ground,95,85,85,65,65,35,137,90,2,,,500,"Water 1",Ground,20
+Espeon,196,184,235,9,265,Psychic,,65,65,60,130,95,110,197,45,2,,,125,Ground,,35
+Umbreon,197,185,236,10,270,Dark,,95,65,110,60,130,65,197,45,2,,,125,Ground,,35
+Murkrow,198,208,237,5,21,Dark,Flying,60,85,42,85,42,91,107,30,1,,,500,Flying,,20
+Slowking,199,82,238,20,795,Water,Psychic,95,75,80,100,110,30,164,70,2,"King's Rock",,500,Monster,"Water 1",20
+Misdreavus,200,214,239,7,10,Ghost,,60,60,60,85,85,85,147,45,3,"Spell Tag",,500,Indeterminate,,25
+Unown,201,61,240,5,50,Psychic,,48,72,48,72,48,48,61,225,2,,,,"No Eggs",,40
+Wobbuffet,202,107,241,13,285,Psychic,,190,33,58,33,58,33,177,45,2,,,500,Indeterminate,,20
+Girafarig,203,147,242,15,415,Normal,Psychic,70,80,65,90,65,85,149,60,2,,,500,Ground,,20
+Pineco,204,93,243,6,72,Bug,,50,65,90,35,35,15,60,190,2,,,500,Bug,,20
+Forretress,205,94,244,12,1258,Bug,Steel,75,90,140,60,60,40,118,75,2,,,500,Bug,,20
+Dunsparce,206,52,245,15,140,Normal,,100,70,70,65,65,45,75,190,2,,,500,Ground,,20
+Gligar,207,189,246,11,648,Ground,Flying,65,75,105,35,65,85,108,60,1,,,500,Bug,,20
+Steelix,208,63,247,92,4000,Steel,Ground,75,85,200,55,65,30,196,25,2,"Metal Coat",,500,Mineral,,25
+Snubbull,209,123,248,6,78,Normal,,60,80,50,40,40,30,63,190,3,,,750,Ground,Fairy,20
+Granbull,210,124,249,14,487,Normal,,90,120,75,60,60,45,178,75,3,,,750,Ground,Fairy,20
+Qwilfish,211,161,250,5,39,Water,Poison,65,95,75,55,55,85,100,45,2,,,500,"Water 2",,20
+Scizor,212,111,31,18,1180,Bug,Steel,70,130,100,55,80,65,200,25,2,,,500,Bug,,25
+Shuckle,213,166,32,6,205,Bug,Rock,20,10,230,10,230,5,80,190,1,Berry,Berry,500,Bug,,20
+Heracross,214,113,50,15,540,Bug,Fighting,80,125,75,40,95,85,200,45,0,,,500,Bug,,25
+Sneasel,215,213,56,9,280,Dark,Ice,55,95,55,35,75,115,132,60,1,"Quick Claw",,500,Ground,,20
+Teddiursa,216,193,61,6,88,Normal,,60,80,50,50,50,40,124,120,2,,,500,Ground,,20
+Ursaring,217,194,62,18,1258,Normal,,90,130,75,75,75,55,189,60,2,,,500,Ground,,20
+Slugma,218,211,63,7,350,Fire,,40,40,40,70,40,20,78,190,2,,,500,Indeterminate,,20
+Magcargo,219,212,67,8,550,Fire,Rock,50,50,120,80,80,30,154,75,2,,,500,Indeterminate,,20
+Swinub,220,191,68,4,65,Ice,Ground,50,50,40,30,30,50,78,225,0,,,500,Ground,,20
+Piloswine,221,192,69,11,558,Ice,Ground,100,100,80,60,60,50,160,75,0,,,500,Ground,,20
+Corsola,222,171,79,6,50,Water,Rock,55,55,85,65,85,35,113,60,3,,,750,"Water 1","Water 3",20
+Remoraid,223,172,80,6,120,Water,,35,65,35,65,35,65,78,190,2,,,500,"Water 1","Water 2",20
+Octillery,224,173,81,9,285,Water,,75,105,75,105,75,45,164,75,2,,,500,"Water 1","Water 2",20
+Delibird,225,190,86,9,160,Ice,Flying,45,55,45,65,45,75,183,45,3,,,500,"Water 1",Ground,20
+Mantine,226,197,87,21,2200,Water,Flying,65,40,70,80,140,70,168,25,0,,,500,"Water 1",,25
+Skarmory,227,198,94,17,505,Steel,Flying,65,80,140,40,70,70,168,25,0,,,500,Flying,,25
+Houndour,228,209,95,6,108,Dark,Fire,45,60,30,80,50,65,114,120,0,,,500,Ground,,20
+Houndoom,229,210,115,14,350,Dark,Fire,75,90,50,110,80,95,204,45,0,,,500,Ground,,20
+Kingdra,230,188,121,18,1520,Water,Dragon,75,95,95,95,95,85,207,45,2,"Dragon Scale",,500,"Water 1",Dragon,20
+Phanpy,231,195,122,5,335,Ground,,90,60,60,40,40,40,124,120,2,,,500,Ground,,20
+Donphan,232,196,127,11,1200,Ground,,90,120,120,60,60,50,189,60,2,,,500,Ground,,20
+Porygon2,233,216,134,6,325,Normal,,85,80,90,105,95,60,180,45,2,,,,Mineral,,20
+Stantler,234,129,135,14,712,Normal,,73,95,62,85,65,85,165,45,0,,,500,Ground,,20
+Smeargle,235,157,137,12,580,Normal,,55,20,35,20,45,75,106,45,3,,,500,Ground,,20
+Tyrogue,236,143,140,7,210,Fighting,,35,35,35,35,35,35,91,75,2,,,0,"No Eggs",,25
+Hitmontop,237,146,146,14,480,Fighting,,50,95,95,35,110,70,138,45,2,,,0,Humanshape,,25
+Smoochum,238,152,156,4,60,Ice,Psychic,45,30,15,85,65,65,87,45,2,"Ice Berry","Ice Berry",1000,"No Eggs",,25
+Elekid,239,154,159,6,235,Electric,,45,63,37,65,55,95,106,45,2,,,250,"No Eggs",,25
+Magby,240,150,160,7,214,Fire,,45,75,37,70,55,83,117,45,2,"Burnt Berry","Burnt Berry",250,"No Eggs",,25
+Miltank,241,149,161,12,755,Normal,,95,80,105,40,70,100,200,45,0,"Moomoo Milk","Moomoo Milk",1000,Ground,,20
+Blissey,242,218,162,15,468,Normal,,255,10,10,75,135,55,255,30,3,"Lucky Egg",,1000,Fairy,,40
+Raikou,243,238,172,19,1780,Electric,,90,85,75,115,100,115,216,3,0,,,,"No Eggs",,80
+Entei,244,239,174,21,1980,Fire,,115,115,85,90,75,100,217,3,0,,,,"No Eggs",,80
+Suicune,245,240,175,20,1870,Water,,100,75,115,90,115,85,215,3,0,,,,"No Eggs",,80
+Larvitar,246,244,181,6,720,Rock,Ground,50,64,50,45,50,41,67,45,0,,,500,Monster,,40
+Pupitar,247,245,182,12,1520,Rock,Ground,70,84,70,65,70,51,144,45,0,,,500,Monster,,40
+Tyranitar,248,246,183,20,2020,Rock,Dark,100,134,110,95,100,61,218,45,0,,,500,Monster,,40
+Lugia,249,247,184,52,2160,Psychic,Flying,106,90,130,90,154,110,220,3,0,,,,"No Eggs",,120
+Ho-Oh,250,248,52,38,1990,Fire,Flying,106,130,90,110,154,90,220,3,0,"Sacred Ash","Sacred Ash",,"No Eggs",,120
+Celebi,251,251,,6,50,Psychic,Grass,100,100,100,100,100,100,64,45,1,MiracleBerry,,,"No Eggs",,120

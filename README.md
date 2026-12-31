@@ -2,9 +2,14 @@
 
 ## What is this?
 
-I made this dataset because I wanted to make it less overwhelming to wrap my head around Gen 1-2 postgame and completion. This dataset currently contains **all Pokémon encounter data**, and will later incorporate species data like evolutions and base stats.
+I made this dataset because I wanted to make it less overwhelming to wrap my head around Gen 1-2 postgame and completion. The **Pokémon encounter data** is the main highlight. The dataset also contains species data, and will later include moveset information.
 
 The end result of my personal goals will be present on the web in the near future.
+
+### Seeking verification
+
+- **Extraneous/impossible wild encounters.** In the code, many locations have encounters, especially fishing and Surfing encounters, that are impossible to actually access in game (for example, fishing in the National Park water fountain to catch Krabby). Only a few of such encounters have been found and removed. There are absolutely still more remaining.
+- **Pokémon heights and weights** were hand-copied. There may be mistakes such as missing or incorrect digits.
 
 ## How can I use it?
 
@@ -12,7 +17,7 @@ I recommend importing it into a proper database, like a SQL database, to make be
 
 There is no license. The data itself is not mine, so please use it, rework it, and reshare it freely.
 
-### Special exceptions (IMPORTANT)
+### Exceptional situations (IMPORTANT)
 
 All encounter data is oriented around the *international releases first*. There are two corrections you need to make manually if you want to use this data for the original Japanese releases:
 

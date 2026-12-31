@@ -179,6 +179,8 @@ Species data is generally the same across every single Generation 1 and Generati
 - **olddex** (integer): "Old Pokédex" number. This is also the Generation 1 Pokédex number for Generation 1 species.
 - **newdex** (integer): "New Pokédex" number.
 - **gen1index** (integer): Internal index number in Generation 1. Generation 2 Pokémon also have these, and it's used for conversion by the Time Capsule.
+- **height** (integer): Species' height in decimeters (meters × 10, to avoid floating-point issues)
+- **weight** (integer): Species' weight in hectograms (kilograms × 10, to avoid floating-point issues)
 - **type1** (string): Species' first type.
 - **type2** (string): Species' second type. Is *null* if the species does not have a second type.
 - **hp** (integer): Species' base HP.
@@ -201,7 +203,15 @@ Species data is generally the same across every single Generation 1 and Generati
 - **egg2** (string): Species' second Egg group. Is *null* if the species is not in a second Egg group.
 - **hatch** (integer): Number of step cycles needed to hatch an Egg of this species.
 
-Species' height and weight may be added in the future. When that happens, the units will be metric (meters for height, kilograms for weight).
+All Egg group names are the ones from Pokémon Stadium 2, not from Generation 3 and later. Here is how they equate:
+
+- "Ground" = Field
+- "Plant" = Grass
+- "Humanshape" = Human-Like
+- "Indeterminate" = Amorphous (Amorphous makes *way* more sense tbh)
+- "No Eggs" = No Eggs Discovered (this should be obvious)
+
+Magnemite and Magneton are pure Electric-type in Generation 1.
 
 ### species_gen1.csv
 
